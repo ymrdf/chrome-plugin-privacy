@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy - ThreadToBlog Converter</title>
+    <style>
+      :root {
+        --bg: #f7f7f2;
+        --card: #ffffff;
+        --ink: #1e1e1e;
+        --muted: #6b6b6b;
+        --accent: #ff6b35;
+        --border: #e4e1d8;
+        --font: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: radial-gradient(circle at top left, #fff7f2 0%, var(--bg) 60%);
+        color: var(--ink);
+        font-family: var(--font);
+      }
+      main {
+        max-width: 860px;
+        margin: 40px auto;
+        padding: 24px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      }
+      h1 {
+        margin-top: 0;
+      }
+      h2 {
+        margin-top: 24px;
+      }
+      p,
+      li {
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .meta {
+        color: var(--muted);
+        font-size: 14px;
+      }
+      ul {
+        padding-left: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy - ThreadToBlog Converter</h1>
+      <div class="meta">Effective date: March 24, 2026</div>
+
+      <p>
+        This privacy policy explains how the ThreadToBlog Converter Chrome extension
+        handles data.
+      </p>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>The extension runs locally in your browser.</li>
+        <li>It does not operate any servers.</li>
+        <li>
+          It only processes data you explicitly provide (a Twitter/X thread URL or
+          the current tab).
+        </li>
+        <li>
+          If you enable AI formatting, the thread content is sent to your
+          configured OpenAI-compatible API endpoint.
+        </li>
+      </ul>
+
+      <h2>Data We Process</h2>
+      <p><strong>Thread content and URL</strong></p>
+      <ul>
+        <li>
+          When you convert a thread, the extension reads the visible thread content
+          from the page you open.
+        </li>
+        <li>This content is used to generate Markdown or HTML output.</li>
+      </ul>
+
+      <p><strong>API key (optional)</strong></p>
+      <ul>
+        <li>
+          If you enable AI formatting, you may store an OpenAI API key in Chrome
+          sync storage.
+        </li>
+        <li>The key is used only to call your chosen AI endpoint.</li>
+      </ul>
+
+      <p><strong>Custom Base URL / Model (optional)</strong></p>
+      <ul>
+        <li>If provided, these settings are stored to configure the AI request.</li>
+      </ul>
+
+      <h2>How Data Is Used</h2>
+      <ul>
+        <li>To extract and format thread content into blog posts.</li>
+        <li>
+          To call an AI API only when AI formatting is turned on.
+        </li>
+      </ul>
+
+      <h2>Data Sharing</h2>
+      <ul>
+        <li>The extension does not share data with the developer or any third parties.</li>
+        <li>
+          If AI formatting is enabled, the thread content is sent to the API
+          endpoint you configured.
+        </li>
+      </ul>
+
+      <h2>Data Storage</h2>
+      <ul>
+        <li>
+          Settings (API key, base URL, model) are stored in Chrome sync storage on
+          your device/account.
+        </li>
+        <li>You can remove them at any time from the Options page.</li>
+      </ul>
+
+      <h2>Children's Privacy</h2>
+      <p>
+        This extension is not directed to children under 13 and does not knowingly
+        collect personal information.
+      </p>
+
+      <h2>Changes to This Policy</h2>
+      <p>
+        If this policy changes, the updated version will be included with the
+        extension and the effective date will be revised.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        If you have questions, contact the extension publisher through the Chrome
+        Web Store listing.
+      </p>
+    </main>
+  </body>
+</html>
